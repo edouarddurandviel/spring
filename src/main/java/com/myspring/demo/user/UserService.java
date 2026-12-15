@@ -80,7 +80,7 @@ public class UserService {
     public UserResponse signup(UsersValidation request) {
 
         if(repository.alreadyCreated(request.email())){
-            throw new RuntimeException("User Allready exists");
+            throw new RuntimeException("User Already exists");
         }
 
         
